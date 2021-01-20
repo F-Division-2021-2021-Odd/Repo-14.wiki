@@ -28,6 +28,12 @@ The robot is developed by ASIMOV Robotics, a company working under Maker Village
 ### *Information Of PRITHVI Bot :
 In New Delhi due to the  growing concerns over the spread of the novel coronavirus among medical professionals, a group of three teenaged students in the national capital has invented a bot that could help to reduce contact between healthcare workers and Covid-19 patients and thus reduse risk.
 
+The students — Nishant Chandna (15), Saurav Maheshkar (16) and Aditya Dubey (17) —conceptualised, designed and built the robot after the Narendra Modi government announced a nationwide lockdown in an attempt to curb the spread of the virus.
+
+The students — Nishant Chandna (15), Saurav Maheshkar (16) and Aditya Dubey (17) —conceptualised, designed and built the robot after the Narendra Modi government announced a nationwide lockdown in an attempt to curb the spread of the virus.
+
+
+
 
 
 
