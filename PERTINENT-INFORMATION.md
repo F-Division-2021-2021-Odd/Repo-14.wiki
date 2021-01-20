@@ -19,5 +19,9 @@ The robot is developed by ASIMOV Robotics, a company working under Maker Village
 
 # 2. ![PRITHVI Bot](https://static.theprint.in/wp-content/uploads/2020/04/Prithvi-robot-1024x576.jpeg)
 
+##  Published by : SIMRIN SIRUR
+## Article Title : Delhi teens invent robot to help medical workers & Covid-19 patients reduce contact
+
+
                                                                                                                                     
 
