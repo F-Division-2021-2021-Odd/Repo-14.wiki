@@ -10,3 +10,5 @@
 ### Publication Date : 2021
 ### Industrial Automation {2021} (Website link) : https://www.industrialautomationindia.in/newsitm/9612/Kerala-government-hospital-deploys-robot-to-serve-COVID-19-patients/news
 
+### Information Of KARMI Bot : 
+
