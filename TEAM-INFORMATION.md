@@ -1,0 +1,9 @@
+## Welcome to the Team-14 wiki!# 
+Project name-
+## PATIENT SEVA BOT
+|Roll no. |Name |USN|
+|---------|-----|---|
+|665|SAMARTH|01FE20BAR006|
+|653|VAIBHAV VERNEKAR|01FE20BAR023|
+|660|PRAJWAL|01FE20BAR033|
+|649|ROHAN|01FE20BBT010|
