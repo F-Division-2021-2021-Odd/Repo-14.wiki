@@ -10,5 +10,6 @@
 ### Publication Date : 2021
 ### Industrial Automation {2021} (Website link) : https://www.industrialautomationindia.in/newsitm/9612/Kerala-government-hospital-deploys-robot-to-serve-COVID-19-patients/news
 
-### Information Of KARMI Bot : A government hospital of kerala  in Ernakulam in Kochi has deployed a bot  to serve food and medicines to Covid-19 patients in the pandemic situation, with an aim to reduce risk of get infected by corona virus  for doctors and health workers.
+### Information Of KARMI Bot :
+A government hospital of kerala  in Ernakulam in Kochi has deployed a bot  to serve food and medicines to Covid-19 patients in the pandemic situation, with an aim to reduce risk of get infected by corona virus  for doctors and health workers.
 
