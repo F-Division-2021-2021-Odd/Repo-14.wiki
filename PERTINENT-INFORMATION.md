@@ -13,6 +13,8 @@
 ### Information Of KARMI Bot :
 A government hospital of kerala  in Ernakulam in Kochi has deployed a bot  to serve food and medicines to Covid-19 patients in the pandemic situation, with an aim to reduce risk of get infected by corona virus  for doctors and health workers.e robot named KARMI-Bot will be used to assist patients at the medical college’s Covid-19 isolation ward, according to a press release from the Ernakulam district Public Relations Department.
 
+Carrying a payload of up to 25kg, the bot is capable of achieving a maximum speed of 1m\sec. UV based disinfection and targeted detergent spray are the additional capabilities of KARMI-Bot.
+
 The robot is developed by ASIMOV Robotics, a company working under Maker Village of Kerala Start-Up Mission, in kerala . The autonomous robot was donated to the Ernakulam government medical college hospital by well-known Malayalam actor Mohanlal’s Viswasanthi Foundation., medicine, collecting the trash used by the patients,  performing disinfection, enable video call between the doctor and patients, etc., are the main responsibilities of the bot. The purpose of this project is to limit the interaction between Covid-19 patients and covid 19 warrior or  health workers or doctor  as well as to address the shortage of PPE kits by minimising their use.
                                                                                                                                     
 
