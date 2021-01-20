@@ -1,3 +1,7 @@
 # NEED STATMENT:
 ## PATIENT SEVA BOT:
 ### UK Multispeciality Hospital at Hubballi is known for its patient's service and hospitality. The hospital management is falling short of staff to take care of their patients.UK hospital is need of automatic Ptient Seva Bots. These robots need to help the hospital staff serve the needs of the patients such as serve food, dispense pills etc.
+
+## Information Sourse:
+![KARMI-Bot ](https://www.industrialautomationindia.in/images/content/products/1587966162Karmi.jpg)
+### Published by : Industrial Automation
