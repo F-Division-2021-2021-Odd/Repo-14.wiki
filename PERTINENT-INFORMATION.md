@@ -5,3 +5,4 @@
 ## Information Sourse:
 ![KARMI-Bot ](https://www.industrialautomationindia.in/images/content/products/1587966162Karmi.jpg)
 ### Published by : Industrial Automation
+### Article Title : Kerala government hospital deploys robot to serve COVID-19 patients
