@@ -3,7 +3,7 @@
 ### UK Multispeciality Hospital at Hubballi is known for its patient's service and hospitality. The hospital management is falling short of staff to take care of their patients.UK hospital is need of automatic Ptient Seva Bots. These robots need to help the hospital staff serve the needs of the patients such as serve food, dispense pills etc.
 
 ## Information Sourse:
-![KARMI-Bot ](https://www.industrialautomationindia.in/images/content/products/1587966162Karmi.jpg)
+1. ![KARMI-Bot ](https://www.industrialautomationindia.in/images/content/products/1587966162Karmi.jpg)
 ### Published by : Industrial Automation
 ### Article Title : Kerala government hospital deploys robot to serve COVID-19 patients
 ###  Source Title : Web page
@@ -16,5 +16,6 @@ A government hospital of kerala  in Ernakulam in Kochi has deployed a bot  to se
 Carrying a payload of up to 25kg, the bot is capable of achieving a maximum speed of 1m\sec. UV based disinfection and targeted detergent spray are the additional capabilities of KARMI-Bot.
 
 The robot is developed by ASIMOV Robotics, a company working under Maker Village of Kerala Start-Up Mission, in kerala . The autonomous robot was donated to the Ernakulam government medical college hospital by well-known Malayalam actor Mohanlal’s Viswasanthi Foundation., medicine, collecting the trash used by the patients,  performing disinfection, enable video call between the doctor and patients, etc., are the main responsibilities of the bot. The purpose of this project is to limit the interaction between Covid-19 patients and covid 19 warrior or  health workers or doctor  as well as to address the shortage of PPE kits by minimising their use.
+
                                                                                                                                     
 
