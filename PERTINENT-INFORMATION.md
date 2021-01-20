@@ -25,6 +25,8 @@ The robot is developed by ASIMOV Robotics, a company working under Maker Village
 ### 4.Publication Date : 5 April, 2020
 ### 5.SIMRIN SIRUR { 5 April, 2020 } (website link) : https://theprint.in/tech/delhi-teens-invent-robot-to-help-medical-workers-covid-19-patients-reduce-contact/395736/
 
+### *Information Of PRITHVI Bot :
+
 
 
 
