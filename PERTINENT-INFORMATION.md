@@ -8,4 +8,5 @@
 ### Article Title : Kerala government hospital deploys robot to serve COVID-19 patients
 ###  Source Title : Web page
 ### Publication Date : 2021
-### Website link : https://www.industrialautomationindia.in/newsitm/9612/Kerala-government-hospital-deploys-robot-to-serve-COVID-19-patients/news
+### Industrial Automation {2021} (Website link) : https://www.industrialautomationindia.in/newsitm/9612/Kerala-government-hospital-deploys-robot-to-serve-COVID-19-patients/news
+
