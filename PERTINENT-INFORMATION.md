@@ -26,6 +26,7 @@ The robot is developed by ASIMOV Robotics, a company working under Maker Village
 ### 5.SIMRIN SIRUR { 5 April, 2020 } (website link) : https://theprint.in/tech/delhi-teens-invent-robot-to-help-medical-workers-covid-19-patients-reduce-contact/395736/
 
 ### *Information Of PRITHVI Bot :
+In New Delhi due to the  growing concerns over the spread of the novel coronavirus among medical professionals, a group of three teenaged students in the national capital has invented a bot that could help to reduce contact between healthcare workers and Covid-19 patients and thus reduse risk.
 
 
 
