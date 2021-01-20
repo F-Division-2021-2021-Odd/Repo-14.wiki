@@ -32,6 +32,7 @@ The students — Nishant Chandna (15), Saurav Maheshkar (16) and Aditya Dubey (1
 
 The students — Nishant Chandna (15), Saurav Maheshkar (16) and Aditya Dubey (17) —conceptualised, designed and built the robot after the Narendra Modi government announced a nationwide lockdown in an attempt to curb the spread of the virus.
 
+The prototype of ‘Prithvi’ is made of cardboard, a programmable board and basic motors, and cost less than Rs 5,000 to build. However, if it does get made on a mass scale, it would require a sturdier build.
 
 
 
