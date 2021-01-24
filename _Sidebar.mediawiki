@@ -1,0 +1,15 @@
+Functions
+SL.NO                Functions
+1.	Hold the food
+2.	Refill the food 
+3.	Dispense the food
+4.	Alert the patient to have the food
+5.	Hold the bottle
+6.	Dispense
+7.	 The water bottle 
+8.	Provision to keep the finger
+9.	Sense the finger
+10.	Display the result
+11.	Notify the patient once the process is done
+12.	It can go straight , backward, right and left
+13.	It can stop when a obstacle comes in its way
