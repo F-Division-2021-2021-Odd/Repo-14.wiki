@@ -1,3 +1,6 @@
+. * * ----
+. * 
+----
 Functions
 SL.NO                Functions
 1.	Hold the food
