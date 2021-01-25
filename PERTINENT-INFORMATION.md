@@ -28,14 +28,9 @@ A government hospital of kerala  in Ernakulam in Kochi has deployed a bot  to se
 ### *Information Of PRITHVI Bot :
 In New Delhi due to the  growing concerns over the spread of the novel coronavirus among medical professionals, a group of three teenaged students in the national capital has invented a bot that could help to reduce contact between healthcare workers and Covid-19 patients and thus reduse risk.
 
-The students — Nishant Chandna (15), Saurav Maheshkar (16) and Aditya Dubey (17) —conceptualised, designed and built the robot after the Narendra Modi government announced a nationwide lockdown in an attempt to curb the spread of the virus.
-
-The students — Nishant Chandna (15), Saurav Maheshkar (16) and Aditya Dubey (17) —conceptualised, designed and built the robot after the Narendra Modi government announced a nationwide lockdown in an attempt to curb the spread of the virus.
-
-The prototype of ‘Prithvi’ is made of cardboard, a programmable board and basic motors, and cost less than Rs 5,000 to build. However, if it does get made on a mass scale, it would require a sturdier build.
-
-“Such a robot would be of immense benefit to doctors and other healthcare workers who come into contact with coronavirus patients — suspected or positive,” .
-
+* The prototype of ‘Prithvi’ is made of cardboard, a programmable board and basic motors, and cost less than Rs 5,000 to build. However, if it does get made on a mass scale, it would require a sturdier build.
+* “Such a robot would be of immense benefit to doctors and other healthcare workers who come into contact with coronavirus patients — suspected or positive,” .
+* The bot is mainly to serve food and pills to the covid-19 patients .
 
 # 3.![remote-controlled robot](https://i.ytimg.com/vi/VMEjeualcWQ/maxresdefault.jpg)
 
