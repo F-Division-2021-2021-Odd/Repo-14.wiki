@@ -40,7 +40,8 @@ In New Delhi due to the  growing concerns over the spread of the novel coronavir
 ### 4.Publication Date : Apr 16, 2020
 ### 5 IndianExpressOnline { Apr 16, 2020} (Website link) :https://www.youtube.com/watch?v=VMEjeualcWQ
 
-##  *Information Of CO-Bot :
+## *Information Of Co-Bot :
+
 * Remote-controlled robot 'Co-Bot' has been developed in West Singhbhum district's Chaibasa. It was developed under supervision of District Deputy Development Commissioner Aditya Ranjan. 
 * ‘Co-Bot’ can provide food & medicine to patients without human intervention, amid COVID-19 pandemic. 
 
@@ -51,6 +52,8 @@ In New Delhi due to the  growing concerns over the spread of the novel coronavir
 ### 3.Source Title : web page
 ### 4.Publication Date :Sun, 17 May 2020
 ### 5 Ayushi Tyagi {Sun, 17 May 2020} (Website link) : https://www.jagran.com/news/national-south-central-railway-robotic-device-to-assist-in-patient-care-in-hospital-20278556.html
+
+* Hyderabad, AI. The South Central Railway Zone has developed a robotic device, 'RAIL-BOT' (R-BOT) .
 
 
 |SL No. |Components or parts used |
