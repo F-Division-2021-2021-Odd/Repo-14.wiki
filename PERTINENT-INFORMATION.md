@@ -52,9 +52,15 @@ In New Delhi due to the  growing concerns over the spread of the novel coronavir
 ### 3.Source Title : web page
 ### 4.Publication Date :Sun, 17 May 2020
 ### 5 Ayushi Tyagi {Sun, 17 May 2020} (Website link) : https://www.jagran.com/news/national-south-central-railway-robotic-device-to-assist-in-patient-care-in-hospital-20278556.html
+ 
+## *Information Of rail-robot :
 
 * Hyderabad, AI. The South Central Railway Zone has developed a robotic device, 'RAIL-BOT' (R-BOT) .
-
+* r-bot is used to assist in hospital management functions for patient care in the wake of the Corona Virus (COVID-19) outbreak.
+* R-BOT will be used to provide medicines, accessories and food to patients without any physical contact, wWhich decreases the life risk from the virus
+* R-Bot is use to controll through a unique mobile application developed as part of innovation supported by the Wi-Fi feature.
+* It as a sensor to read the body temperature , able to raise an alarm in case of any unusually high temperature readings to alert patients to incoming medics.
+* It work two way audio and video recording.
 
 |SL No. |Components or parts used |
 |-------|-------------------------|
