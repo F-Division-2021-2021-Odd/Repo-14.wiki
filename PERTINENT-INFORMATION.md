@@ -44,6 +44,15 @@ In New Delhi due to the  growing concerns over the spread of the novel coronavir
 * Remote-controlled robot 'Co-Bot' has been developed in West Singhbhum district's Chaibasa. It was developed under supervision of District Deputy Development Commissioner Aditya Ranjan. 
 * ‘Co-Bot’ can provide food & medicine to patients without human intervention, amid COVID-19 pandemic. 
 
+# 4.![South central railway robot](https://www.jagranimages.com/images/newimg/17052020/17_05_2020-robotic_device_20278556.jpg)
+
+### 1.Author: Ayushi Tyagi
+### 2.Article Title :South Central Railway to take care of patients in Hospital, a robotic device
+### 3.Source Title : web page
+### 4.Publication Date :Sun, 17 May 2020
+### 5 Ayushi Tyagi {Sun, 17 May 2020} (Website link) : https://www.jagran.com/news/national-south-central-railway-robotic-device-to-assist-in-patient-care-in-hospital-20278556.html
+
+
 |SL No. |Components or parts used |
 |-------|-------------------------|
 
