@@ -39,6 +39,11 @@ In New Delhi due to the  growing concerns over the spread of the novel coronavir
 ### 3.Source Title : You tube
 ### 4.Publication Date : Apr 16, 2020
 ### 5 IndianExpressOnline { Apr 16, 2020} (Website link) :https://www.youtube.com/watch?v=VMEjeualcWQ
+
+##  *Information Of CO-Bot :
+* Remote-controlled robot 'Co-Bot' has been developed in West Singhbhum district's Chaibasa. It was developed under supervision of District Deputy Development Commissioner Aditya Ranjan. 
+* ‘Co-Bot’ can provide food & medicine to patients without human intervention, amid COVID-19 pandemic. 
+
 |SL No. |Components or parts used |
 |-------|-------------------------|
 
