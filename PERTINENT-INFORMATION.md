@@ -36,6 +36,9 @@ The prototype of ‘Prithvi’ is made of cardboard, a programmable board and ba
 
 “Such a robot would be of immense benefit to doctors and other healthcare workers who come into contact with coronavirus patients — suspected or positive,” .
 
+
+# 3.![remote-controlled robot](https://i.ytimg.com/vi/VMEjeualcWQ/maxresdefault.jpg)
+
 |SL No. |Components or parts used |
 |-------|-------------------------|
 
