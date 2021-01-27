@@ -1,3 +1,5 @@
+image::https://github.com/F-Division-2021-2021-Odd/Repo-14/blob/main/Screenshot%202021-01-25%20095203.png?raw=true[Altas Robo]
+
 image::https://github.com/F-Division-2021-2021-Odd/Repo-14/blob/main/Screenshot%202021-01-25%20095203.png[function tree]. * * ----
 . * 
 ----
