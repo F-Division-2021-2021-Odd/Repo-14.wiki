@@ -4,7 +4,7 @@ image::https://github.com/F-Division-2021-2021-Odd/Repo-14/blob/main/Screenshot%
  * * ----
 . * 
 ----
-List of Functions
+|List of Functions|
 SL.NO                Functions
 1.	Hold the food
 2.	Refill the food 
