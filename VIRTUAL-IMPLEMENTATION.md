@@ -5,6 +5,9 @@
 ## BOTTLE DISPENSING :
 ![BOTTLE](https://github.com/F-Division-2021-2021-Odd/Repo-14/blob/main/FLOW%20CHART%20BOTTLE.PNG?raw=true)
 
+## Movement:
+![move](https://github.com/F-Division-2021-2021-Odd/Repo-14/blob/main/IMG_20210302_112328__01.jpg?raw=true)
+
 
 
 # BILL OF MATERIAL 
